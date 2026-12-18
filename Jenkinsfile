@@ -1,6 +1,6 @@
 pipeline {
     agent any
-    triggers { pollSCM('* * * * *') }   // polls every minute; fine for a short demo
+    triggers { pollSCM('* * * * *') }
     stages {
         stage('Build') {
             steps {
